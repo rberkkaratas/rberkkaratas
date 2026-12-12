@@ -12,4 +12,4 @@ Before Bestplay I worked on football analytics, and I still build data tools for
 
 I write about building sports products and working with sports data at [rberkkaratas.com](https://rberkkaratas.com).
 
-[LinkedIn](https://www.linkedin.com/in/rberkkaratas/) · [Site](https://rberkkaratas.com)
+[LinkedIn](https://www.linkedin.com/in/rberkkaratas/) · [X](https://x.com/rberkkaratas_) · [Site](https://rberkkaratas.com)
